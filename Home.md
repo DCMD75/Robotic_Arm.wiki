@@ -16,4 +16,5 @@ Here is an example:
 
 ## Statics of manipulators
 
- 
+Using the Jacobian matrix we can easily get the torque on each joints.
+
