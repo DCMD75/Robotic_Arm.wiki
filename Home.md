@@ -21,7 +21,7 @@ Using the Jacobian matrix we can easily get the torque on each joints.
 ### Motor detail
 
 ![motor_wiring](https://user-images.githubusercontent.com/40203144/41868755-4acae478-78b7-11e8-83b8-d9520cbc0da6.jpg)
-
+![motor_size](https://user-images.githubusercontent.com/40203144/41868789-663ff3ce-78b7-11e8-934e-8e8e0ccc7da4.jpg)
 Motors have the following caracteristic
 - reduction 1:522
 - no load speed 7rpm
